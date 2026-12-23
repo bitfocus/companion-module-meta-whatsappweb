@@ -1,4 +1,4 @@
-# companion-module-meta-whatsapp
+# companion-module-meta-whatsappweb
 
 Send WhatsApp messages, images and documents from a Bitfocus Companion button, to a
 person or to a group.

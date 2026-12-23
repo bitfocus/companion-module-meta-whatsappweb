@@ -1,14 +1,14 @@
 {
 	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
 	"type": "connection",
-	"id": "meta-whatsapp",
-	"name": "Meta WhatsApp",
+	"id": "meta-whatsappweb",
+	"name": "WhatsApp Web (unofficial)",
 	"shortname": "WhatsApp",
 	"description": "Send WhatsApp messages, images and documents from a button, using the unofficial multi-device web protocol",
 	"version": "0.0.0",
 	"license": "GPL-3.0-only",
-	"repository": "git+https://github.com/bitfocus/companion-module-meta-whatsapp.git",
-	"bugs": "https://github.com/bitfocus/companion-module-meta-whatsapp/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-meta-whatsappweb.git",
+	"bugs": "https://github.com/bitfocus/companion-module-meta-whatsappweb/issues",
 	"maintainers": [
 		{
 			"name": "VT-Media",
@@ -24,7 +24,7 @@
 			"filesystem": true
 		}
 	},
-	"legacyIds": [],
+	"legacyIds": ["meta-whatsapp"],
 	"manufacturer": "Meta",
 	"products": ["WhatsApp"],
 	"keywords": ["messaging", "notification", "alerting", "chat"]
