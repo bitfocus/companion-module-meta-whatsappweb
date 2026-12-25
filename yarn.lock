@@ -1120,9 +1120,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"baileys@npm:7.2.2":
-  version: 7.2.2
-  resolution: "baileys@npm:7.2.2"
+"baileys@npm:7.2.4":
+  version: 7.2.4
+  resolution: "baileys@npm:7.2.4"
   dependencies:
     "@cacheable/node-cache": "npm:^1.4.0"
     "@hapi/boom": "npm:^9.1.3"
@@ -1151,7 +1151,7 @@ __metadata:
       optional: true
     sharp:
       optional: true
-  checksum: 10c0/65b25b293089a565904d784cb7d917b87199a1a36dfeda683f8108701458e06d1789ddc43531a7c561a8200b77d88e9b569244900cfe48a17868a3495fe0e460
+  checksum: 10c0/e5f7e509721974475401a2d78ef6f851b6b0b940440306b86cf5efab9f29b2c988689af24906ce7f7bec06c39d9fe5560cba0153712c01a637280c0858b38555
   languageName: node
   linkType: hard
 
@@ -1205,7 +1205,7 @@ __metadata:
     "@companion-module/base": "npm:~2.2.2"
     "@companion-module/tools": "npm:^3.2.2"
     "@types/node": "npm:^26.6.12"
-    baileys: "npm:7.2.2"
+    baileys: "npm:7.2.4"
     eslint: "npm:^10.17.0"
     jimp: "npm:1.7.0"
     prettier: "npm:^3.10.2"
